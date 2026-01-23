@@ -14,10 +14,10 @@ services:
     volumes:
       - db:/data/postgres
     networks:
-      - db
+      - dev69-net
 
 networks:
-  db:
+  dev69-net:
     driver: bridge
 
 volumes:

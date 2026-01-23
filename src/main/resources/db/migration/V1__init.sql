@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS software_engineer (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  tech_stack VARCHAR(255) NOT NULL
+);

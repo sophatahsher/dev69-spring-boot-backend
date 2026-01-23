@@ -8,6 +8,9 @@ public class SoftwareEngineerCreateRequest {
     @Schema(example = "Alice")
     private String name;
 
+    @Schema(example = "sophat.chhay@gmail.com")
+    private String email;
+
     @Schema(example = "Java, Spring Boot, PostgreSQL")
     private String techStack;
 
@@ -17,6 +20,14 @@ public class SoftwareEngineerCreateRequest {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     public String getTechStack() {

@@ -34,7 +34,7 @@ public class SecurityConfig {
                 .cors(Customizer.withDefaults())
                 .sessionManagement(sm-> sm.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
-                    .requestMatchers("/actuator/health").permitAll()
+                    .requestMatchers("/actuator", "/actuator/health").permitAll()
                     .requestMatchers("/actuator/**").hasRole("ADMIN") // -H "Authorization: Bearer <ACCESS_TOKEN>" && Role: ADMIN
                     .requestMatchers(
                         "/swagger-ui/**",
